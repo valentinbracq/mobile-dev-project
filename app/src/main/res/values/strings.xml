@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SeriesTrack</string>
+
+    <!-- États communs -->
+    <string name="loading">Chargement…</string>
+    <string name="loading_more">Chargement de la suite…</string>
+    <string name="retry">Réessayer</string>
+    <string name="error_title">Oups, un problème est survenu</string>
+    <string name="error_network">Impossible de joindre le serveur. Vérifiez votre connexion internet.</string>
+    <string name="error_server">Le serveur a renvoyé une réponse inattendue. Réessayez dans un instant.</string>
+    <string name="error_not_found">Cette série est introuvable.</string>
+    <string name="error_unknown">Une erreur inattendue s\'est produite.</string>
+    <string name="unknown_title">Titre inconnu</string>
+    <string name="unknown_value">inconnue</string>
+
+    <!-- Écran liste -->
+    <string name="search_placeholder">Rechercher une série…</string>
+    <string name="cd_clear_search">Effacer la recherche</string>
+    <string name="cd_show_poster">Affiche de %1$s</string>
+    <string name="no_results_title">Aucun résultat</string>
+    <string name="no_results_message">Aucune série ne correspond à « %1$s ».</string>
+    <string name="no_shows_title">Aucune série</string>
+    <string name="no_shows_message">La liste des séries populaires est vide pour le moment.</string>
+    <string name="end_of_list">Vous avez tout vu !</string>
+    <string name="select_show_hint">Choisissez une série dans la liste pour afficher sa fiche.</string>
+
+    <!-- Statuts -->
+    <string name="status_running">En cours</string>
+    <string name="status_ended">Terminée</string>
+    <string name="status_canceled">Annulée</string>
+    <string name="status_tbd">À déterminer</string>
+    <string name="status_in_development">En développement</string>
+    <string name="status_new">Nouvelle série</string>
+
+    <!-- Fiche détaillée -->
+    <string name="cd_back">Retour</string>
+    <string name="cd_gallery_picture">Image de la série</string>
+    <string name="detail_dates">Début : %1$s · Fin : %2$s</string>
+    <string name="date_ongoing">en cours</string>
+    <string name="date_unknown">non communiquée</string>
+    <string name="detail_runtime">%1$d min par épisode</string>
+    <string name="detail_rating">%1$s/10</string>
+    <string name="detail_no_rating">Pas encore notée</string>
+    <string name="detail_synopsis">Synopsis</string>
+    <string name="read_more">Lire la suite</string>
+    <string name="read_less">Réduire</string>
+    <string name="detail_next_episode">Prochain épisode</string>
+    <string name="episode_code">S%1$02d · É%2$02d</string>
+    <string name="detail_air_date">Diffusion le %1$s</string>
+    <string name="detail_gallery">Galerie</string>
+    <string name="detail_episodes">Épisodes</string>
+    <string name="detail_no_episodes">Aucun épisode répertorié.</string>
+    <string name="season_title">Saison %1$d</string>
+    <string name="season_special">Épisodes spéciaux</string>
+    <string name="episode_untitled">Sans titre</string>
+
+    <plurals name="detail_votes">
+        <item quantity="one">%1$d vote</item>
+        <item quantity="many">%1$d votes</item>
+        <item quantity="other">%1$d votes</item>
+    </plurals>
+    <plurals name="episode_count">
+        <item quantity="one">%1$d épisode</item>
+        <item quantity="many">%1$d épisodes</item>
+        <item quantity="other">%1$d épisodes</item>
+    </plurals>
+</resources>
