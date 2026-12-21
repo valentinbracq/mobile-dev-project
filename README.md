@@ -9,7 +9,7 @@ de chaque série.
 | Valentin Bracq | _@valentinbracq_ |
 | Matthieu Balliste | _@matthieu-tech_ |
 
-**Vidéo de démonstration** (2 min 45) : [YouTube](https://youtu.be/R4RbheX1r9U) · **APK de debug** : [SeriesTrack-debug.apk](https://github.com/valentinbracq/mobile-dev-project/releases/download/v1.0/SeriesTrack-debug.apk) ([release v1.0](https://github.com/valentinbracq/mobile-dev-project/releases/tag/v1.0))
+**Vidéo de démonstration** (2 min 53) : [YouTube](https://www.youtube.com/watch?v=wf7IfrOSaTc) · **APK de debug** : [SeriesTrack-debug.apk](https://github.com/valentinbracq/mobile-dev-project/releases/download/v1.0/SeriesTrack-debug.apk) ([release v1.0](https://github.com/valentinbracq/mobile-dev-project/releases/tag/v1.0))
 
 ## Captures d'écran
 
